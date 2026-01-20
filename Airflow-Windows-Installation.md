@@ -79,9 +79,10 @@ Additional Steps
 
 Set up the Airflow user (Optional):
 
-airflow users create
---username admin
---firstname keer
---lastname s
---role Admin
---email test@admin.com
+ airflow users create \
+  --username admin \
+  --firstname keer \
+  --lastname s \
+  --role Admin \
+  --email test@admin.com \
+  --password root
