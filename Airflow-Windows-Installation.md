@@ -52,7 +52,7 @@ Step 5: Initialize the Database
 
 Set the Airflow home directory:
 
-export AIRFLOW_HOME=~/airflow
+export AIRFLOW_HOME=~/airflow (everytime after source env)
 
 Initialize the database:
 
@@ -64,7 +64,10 @@ Start the web server:
 
 airflow webserver --port 8085
 
-source ~/airflow_project/airflow_venv/bin/activate
+source ~projects/airflow_project/airflow_venv/bin/activate
+
+cd projects/airflow_project/airflow_venv/bin
+source activate
 
 airflow scheduler
 
@@ -78,7 +81,7 @@ Set up the Airflow user (Optional):
 
 airflow users create
 --username admin
---firstname gowtham
---lastname sb
+--firstname keer
+--lastname s
 --role Admin
---email [test@admin.com](mailto:test@admin.com)
+--email test@admin.com
