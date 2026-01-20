@@ -64,7 +64,7 @@ Start the web server:
 
 airflow webserver --port 8085
 
-source ~projects/airflow_project/airflow_venv/bin/activate
+source projects/airflow_project/airflow_venv/bin/activate
 
 cd projects/airflow_project/airflow_venv/bin
 source activate
