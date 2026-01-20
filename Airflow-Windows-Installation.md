@@ -30,9 +30,9 @@ cd airflow_project
 
 Create a virtual environment:
 
-virtualenv airflow_venv
+virtualenv airflow_venv(once install)
 
-source airflow_venv/bin/activate
+source airflow_venv/bin/activate (Everytime we need to start with this)
 
 Step 4: Install Apache Airflow with Constraints
 
